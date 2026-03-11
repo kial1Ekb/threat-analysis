@@ -1,0 +1,154 @@
+{
+  "report_date": "2026-03-11 22:40:50",
+  "summary": {
+    "total_ips_checked": 5,
+    "threat_ips_found": 4,
+    "blocked_ips": [
+      "185.220.101.34",
+      "45.33.32.156",
+      "91.219.236.222",
+      "23.129.64.210"
+    ],
+    "total_cve_analyzed": 277175,
+    "critical_cve_count": 39893,
+    "high_cve_count": 101341,
+    "medium_cve_count": 126020,
+    "low_cve_count": 9921
+  },
+  "virustotal_results": [
+    {
+      "ip": "185.220.101.34",
+      "country": "DE",
+      "owner": "Stiftung Erneuerbare Freiheit",
+      "malicious": 16,
+      "suspicious": 5,
+      "harmless": 45,
+      "undetected": 28,
+      "reputation": -25,
+      "total_detections": 21,
+      "is_threat": true
+    },
+    {
+      "ip": "45.33.32.156",
+      "country": "US",
+      "owner": "Akamai Connected Cloud",
+      "malicious": 4,
+      "suspicious": 1,
+      "harmless": 56,
+      "undetected": 33,
+      "reputation": 0,
+      "total_detections": 5,
+      "is_threat": true
+    },
+    {
+      "ip": "198.51.100.1",
+      "country": "N/A",
+      "owner": "N/A",
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 57,
+      "undetected": 37,
+      "reputation": 0,
+      "total_detections": 0,
+      "is_threat": false
+    },
+    {
+      "ip": "91.219.236.222",
+      "country": "HU",
+      "owner": "ServerAstra Kft.",
+      "malicious": 8,
+      "suspicious": 0,
+      "harmless": 52,
+      "undetected": 34,
+      "reputation": 0,
+      "total_detections": 8,
+      "is_threat": true
+    },
+    {
+      "ip": "23.129.64.210",
+      "country": "US",
+      "owner": "Emerald Onion",
+      "malicious": 14,
+      "suspicious": 5,
+      "harmless": 47,
+      "undetected": 28,
+      "reputation": -26,
+      "total_detections": 19,
+      "is_threat": true
+    }
+  ],
+  "top_10_cve": [
+    {
+      "CVE-ID": "CVE-1999-0002",
+      "CVSS_SCORE": 10.0,
+      "severity_calc": "CRITICAL",
+      "CWE-ID": "CWE-119"
+    },
+    {
+      "CVE-ID": "CVE-1999-0003",
+      "CVSS_SCORE": 10.0,
+      "severity_calc": "CRITICAL",
+      "CWE-ID": "NVD-CWE-Other"
+    },
+    {
+      "CVE-ID": "CVE-1999-0005",
+      "CVSS_SCORE": 10.0,
+      "severity_calc": "CRITICAL",
+      "CWE-ID": "NVD-CWE-Other"
+    },
+    {
+      "CVE-ID": "CVE-1999-0008",
+      "CVSS_SCORE": 10.0,
+      "severity_calc": "CRITICAL",
+      "CWE-ID": "NVD-CWE-Other"
+    },
+    {
+      "CVE-ID": "CVE-1999-0009",
+      "CVSS_SCORE": 10.0,
+      "severity_calc": "CRITICAL",
+      "CWE-ID": "NVD-CWE-Other"
+    },
+    {
+      "CVE-ID": "CVE-1999-0018",
+      "CVSS_SCORE": 10.0,
+      "severity_calc": "CRITICAL",
+      "CWE-ID": "NVD-CWE-Other"
+    },
+    {
+      "CVE-ID": "CVE-1999-0042",
+      "CVSS_SCORE": 10.0,
+      "severity_calc": "CRITICAL",
+      "CWE-ID": "NVD-CWE-Other"
+    },
+    {
+      "CVE-ID": "CVE-1999-0046",
+      "CVSS_SCORE": 10.0,
+      "severity_calc": "CRITICAL",
+      "CWE-ID": "CWE-120"
+    },
+    {
+      "CVE-ID": "CVE-1999-0047",
+      "CVSS_SCORE": 10.0,
+      "severity_calc": "CRITICAL",
+      "CWE-ID": "NVD-CWE-Other"
+    },
+    {
+      "CVE-ID": "CVE-1999-0048",
+      "CVSS_SCORE": 10.0,
+      "severity_calc": "CRITICAL",
+      "CWE-ID": "NVD-CWE-Other"
+    }
+  ],
+  "top_10_cwe_types": {
+    "NVD-CWE-Other": 53445,
+    "CWE-79": 35524,
+    "CWE-89": 13878,
+    "CWE-119": 12041,
+    "CWE-20": 10787,
+    "CWE-787": 9148,
+    "CWE-200": 8546,
+    "CWE-352": 7436,
+    "CWE-125": 6775,
+    "CWE-22": 6688
+  }
+}
